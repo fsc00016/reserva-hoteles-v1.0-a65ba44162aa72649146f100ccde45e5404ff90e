@@ -4,7 +4,10 @@ import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.PastOrPresent;
 import java.time.LocalDate;
-
+/**
+ *
+ * @author fsc00016@red.ujaen.es
+ */
 public class Incidencia {
     private int id;  // Nuevo campo para ID único
 
